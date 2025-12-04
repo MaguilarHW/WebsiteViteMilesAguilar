@@ -1,0 +1,519 @@
+{
+  "totalRecords": 18862,
+  "pollutants": [
+    "Nitrogen dioxide (NO2)",
+    "Fine particles (PM 2.5)",
+    "Boiler Emissions- Total SO2 Emissions",
+    "Ozone (O3)",
+    "Asthma emergency department visits due to PM2.5",
+    "Annual vehicle miles traveled",
+    "Respiratory hospitalizations due to PM2.5 (age 20+)",
+    "Asthma hospitalizations due to Ozone",
+    "Boiler Emissions- Total NOx Emissions",
+    "Boiler Emissions- Total PM2.5 Emissions",
+    "Outdoor Air Toxics - Formaldehyde",
+    "Outdoor Air Toxics - Benzene",
+    "Asthma emergency departments visits due to Ozone",
+    "Annual vehicle miles traveled (cars)",
+    "Annual vehicle miles traveled (trucks)",
+    "Cardiovascular hospitalizations due to PM2.5 (age 40+)",
+    "Deaths due to PM2.5",
+    "Cardiac and respiratory deaths due to Ozone"
+  ],
+  "neighborhoodCount": 114,
+  "dateRange": {
+    "start": "2005-01-01",
+    "end": "2023-06-01"
+  },
+  "dailyData": [
+    {
+      "date": "2005-01-01",
+      "formattedDate": "Dec 31, 2004",
+      "Annual vehicle miles traveled": 67.18,
+      "Asthma emergency department visits due to PM2.5": 90.43,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 20.73,
+      "Asthma hospitalizations due to Ozone": 13.52,
+      "Outdoor Air Toxics - Formaldehyde": 3.2,
+      "Asthma emergency departments visits due to Ozone": 67.7,
+      "Annual vehicle miles traveled (cars)": 62.8,
+      "Outdoor Air Toxics - Benzene": 2.91,
+      "Annual vehicle miles traveled (trucks)": 3.77,
+      "Deaths due to PM2.5": 66.91,
+      "Cardiac and respiratory deaths due to Ozone": 5.09,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 26.15
+    },
+    {
+      "date": "2008-12-01",
+      "formattedDate": "Nov 30, 2008",
+      "Nitrogen dioxide (NO2)": 28.29,
+      "Fine particles (PM 2.5)": 12.27
+    },
+    {
+      "date": "2009-01-01",
+      "formattedDate": "Dec 31, 2008",
+      "Asthma emergency department visits due to PM2.5": 73.48,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 14.44,
+      "Asthma hospitalizations due to Ozone": 14.05,
+      "Asthma emergency departments visits due to Ozone": 76.27,
+      "Deaths due to PM2.5": 49.26,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 17.71,
+      "Cardiac and respiratory deaths due to Ozone": 4.87
+    },
+    {
+      "date": "2009-06-01",
+      "formattedDate": "May 31, 2009",
+      "Nitrogen dioxide (NO2)": 22.08,
+      "Fine particles (PM 2.5)": 11.1,
+      "Ozone (O3)": 24.76
+    },
+    {
+      "date": "2009-12-01",
+      "formattedDate": "Nov 30, 2009",
+      "Nitrogen dioxide (NO2)": 25.37,
+      "Fine particles (PM 2.5)": 10.25
+    },
+    {
+      "date": "2010-01-01",
+      "formattedDate": "Dec 31, 2009",
+      "Annual vehicle miles traveled": 73.14,
+      "Annual vehicle miles traveled (cars)": 67.61,
+      "Annual vehicle miles traveled (trucks)": 3.42
+    },
+    {
+      "date": "2010-06-01",
+      "formattedDate": "May 31, 2010",
+      "Fine particles (PM 2.5)": 12.21,
+      "Nitrogen dioxide (NO2)": 20.43,
+      "Ozone (O3)": 32.44
+    },
+    {
+      "date": "2010-12-01",
+      "formattedDate": "Nov 30, 2010",
+      "Nitrogen dioxide (NO2)": 27.2,
+      "Fine particles (PM 2.5)": 11.88
+    },
+    {
+      "date": "2011-01-01",
+      "formattedDate": "Dec 31, 2010",
+      "Outdoor Air Toxics - Formaldehyde": 2.16,
+      "Outdoor Air Toxics - Benzene": 1.64
+    },
+    {
+      "date": "2011-06-01",
+      "formattedDate": "May 31, 2011",
+      "Fine particles (PM 2.5)": 11.79,
+      "Nitrogen dioxide (NO2)": 19.91,
+      "Ozone (O3)": 31.82
+    },
+    {
+      "date": "2011-12-01",
+      "formattedDate": "Nov 30, 2011",
+      "Nitrogen dioxide (NO2)": 23.38,
+      "Fine particles (PM 2.5)": 9.56
+    },
+    {
+      "date": "2012-01-02",
+      "formattedDate": "Jan 1, 2012",
+      "Asthma emergency department visits due to PM2.5": 67.58,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 12.09,
+      "Asthma hospitalizations due to Ozone": 14.31,
+      "Asthma emergency departments visits due to Ozone": 82.67,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 13.37,
+      "Deaths due to PM2.5": 41.74,
+      "Cardiac and respiratory deaths due to Ozone": 5.14
+    },
+    {
+      "date": "2012-06-01",
+      "formattedDate": "May 31, 2012",
+      "Nitrogen dioxide (NO2)": 18.33,
+      "Fine particles (PM 2.5)": 10.66,
+      "Ozone (O3)": 32.92
+    },
+    {
+      "date": "2012-12-01",
+      "formattedDate": "Nov 30, 2012",
+      "Nitrogen dioxide (NO2)": 23.55,
+      "Fine particles (PM 2.5)": 10.03
+    },
+    {
+      "date": "2013-01-01",
+      "formattedDate": "Dec 31, 2012",
+      "Boiler Emissions- Total SO2 Emissions": 14.23,
+      "Boiler Emissions- Total PM2.5 Emissions": 1.66,
+      "Boiler Emissions- Total NOx Emissions": 56.3
+    },
+    {
+      "date": "2013-06-01",
+      "formattedDate": "May 31, 2013",
+      "Nitrogen dioxide (NO2)": 17.65,
+      "Fine particles (PM 2.5)": 10.56,
+      "Ozone (O3)": 30.04
+    },
+    {
+      "date": "2013-12-01",
+      "formattedDate": "Nov 30, 2013",
+      "Nitrogen dioxide (NO2)": 24.53,
+      "Fine particles (PM 2.5)": 10.89
+    },
+    {
+      "date": "2014-01-01",
+      "formattedDate": "Dec 31, 2013",
+      "Outdoor Air Toxics - Formaldehyde": 1.54,
+      "Outdoor Air Toxics - Benzene": 0.92
+    },
+    {
+      "date": "2014-06-01",
+      "formattedDate": "May 31, 2014",
+      "Fine particles (PM 2.5)": 8.99,
+      "Nitrogen dioxide (NO2)": 16.23,
+      "Ozone (O3)": 30.45
+    },
+    {
+      "date": "2014-12-01",
+      "formattedDate": "Nov 30, 2014",
+      "Nitrogen dioxide (NO2)": 25.27,
+      "Fine particles (PM 2.5)": 9.63
+    },
+    {
+      "date": "2015-01-01",
+      "formattedDate": "Dec 31, 2014",
+      "Boiler Emissions- Total SO2 Emissions": 7.75,
+      "Fine particles (PM 2.5)": 9.04,
+      "Asthma emergency department visits due to PM2.5": 54.18,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 12.2,
+      "Nitrogen dioxide (NO2)": 20.35,
+      "Asthma hospitalizations due to Ozone": 10.59,
+      "Boiler Emissions- Total NOx Emissions": 51.28,
+      "Boiler Emissions- Total PM2.5 Emissions": 1.09,
+      "Asthma emergency departments visits due to Ozone": 72.23,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 16.99,
+      "Deaths due to PM2.5": 38.56,
+      "Cardiac and respiratory deaths due to Ozone": 4.89
+    },
+    {
+      "date": "2015-06-01",
+      "formattedDate": "May 31, 2015",
+      "Nitrogen dioxide (NO2)": 15.74,
+      "Fine particles (PM 2.5)": 9.76,
+      "Ozone (O3)": 30.91
+    },
+    {
+      "date": "2015-12-01",
+      "formattedDate": "Nov 30, 2015",
+      "Nitrogen dioxide (NO2)": 23.73,
+      "Fine particles (PM 2.5)": 8.46
+    },
+    {
+      "date": "2015-12-31",
+      "formattedDate": "Dec 30, 2015",
+      "Nitrogen dioxide (NO2)": 19.47,
+      "Fine particles (PM 2.5)": 7.88
+    },
+    {
+      "date": "2016-06-01",
+      "formattedDate": "May 31, 2016",
+      "Nitrogen dioxide (NO2)": 15.19,
+      "Fine particles (PM 2.5)": 8.46,
+      "Ozone (O3)": 32.98
+    },
+    {
+      "date": "2016-12-01",
+      "formattedDate": "Nov 30, 2016",
+      "Nitrogen dioxide (NO2)": 25.88,
+      "Fine particles (PM 2.5)": 8.2
+    },
+    {
+      "date": "2017-01-01",
+      "formattedDate": "Dec 31, 2016",
+      "Nitrogen dioxide (NO2)": 19.68,
+      "Fine particles (PM 2.5)": 7.74,
+      "Asthma emergency department visits due to PM2.5": 43.58,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 7.44,
+      "Asthma hospitalizations due to Ozone": 8.53,
+      "Asthma emergency departments visits due to Ozone": 60.46,
+      "Deaths due to PM2.5": 33.92,
+      "Cardiac and respiratory deaths due to Ozone": 4.85,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 9.65
+    },
+    {
+      "date": "2017-06-01",
+      "formattedDate": "May 31, 2017",
+      "Nitrogen dioxide (NO2)": 15.4,
+      "Fine particles (PM 2.5)": 9.38,
+      "Ozone (O3)": 28.79
+    },
+    {
+      "date": "2017-12-01",
+      "formattedDate": "Nov 30, 2017",
+      "Nitrogen dioxide (NO2)": 24.77,
+      "Fine particles (PM 2.5)": 8.57
+    },
+    {
+      "date": "2018-01-01",
+      "formattedDate": "Dec 31, 2017",
+      "Nitrogen dioxide (NO2)": 18.82,
+      "Fine particles (PM 2.5)": 7.38
+    },
+    {
+      "date": "2018-06-01",
+      "formattedDate": "May 31, 2018",
+      "Fine particles (PM 2.5)": 8.69,
+      "Nitrogen dioxide (NO2)": 14.24,
+      "Ozone (O3)": 29.92
+    },
+    {
+      "date": "2018-12-01",
+      "formattedDate": "Nov 30, 2018",
+      "Fine particles (PM 2.5)": 7.72,
+      "Nitrogen dioxide (NO2)": 22.15
+    },
+    {
+      "date": "2019-01-01",
+      "formattedDate": "Dec 31, 2018",
+      "Nitrogen dioxide (NO2)": 17.32,
+      "Fine particles (PM 2.5)": 7.01,
+      "Annual vehicle miles traveled": 79.97,
+      "Annual vehicle miles traveled (cars)": 72.91,
+      "Annual vehicle miles traveled (trucks)": 4.48
+    },
+    {
+      "date": "2019-06-01",
+      "formattedDate": "May 31, 2019",
+      "Nitrogen dioxide (NO2)": 14.68,
+      "Fine particles (PM 2.5)": 8.31,
+      "Ozone (O3)": 29.65
+    },
+    {
+      "date": "2019-12-01",
+      "formattedDate": "Nov 30, 2019",
+      "Nitrogen dioxide (NO2)": 25.09,
+      "Fine particles (PM 2.5)": 7.81
+    },
+    {
+      "date": "2020-01-01",
+      "formattedDate": "Dec 31, 2019",
+      "Fine particles (PM 2.5)": 6.32,
+      "Nitrogen dioxide (NO2)": 16.81
+    },
+    {
+      "date": "2020-06-01",
+      "formattedDate": "May 31, 2020",
+      "Nitrogen dioxide (NO2)": 12.13,
+      "Fine particles (PM 2.5)": 7.17,
+      "Ozone (O3)": 29.73
+    },
+    {
+      "date": "2020-12-01",
+      "formattedDate": "Nov 30, 2020",
+      "Fine particles (PM 2.5)": 6.9,
+      "Nitrogen dioxide (NO2)": 21.84
+    },
+    {
+      "date": "2021-01-01",
+      "formattedDate": "Dec 31, 2020",
+      "Nitrogen dioxide (NO2)": 17,
+      "Fine particles (PM 2.5)": 6.76
+    },
+    {
+      "date": "2021-06-01",
+      "formattedDate": "May 31, 2021",
+      "Nitrogen dioxide (NO2)": 12.63,
+      "Fine particles (PM 2.5)": 8.62,
+      "Ozone (O3)": 29.74
+    },
+    {
+      "date": "2021-12-01",
+      "formattedDate": "Nov 30, 2021",
+      "Nitrogen dioxide (NO2)": 21.33,
+      "Fine particles (PM 2.5)": 7.08
+    },
+    {
+      "date": "2022-01-01",
+      "formattedDate": "Dec 31, 2021",
+      "Nitrogen dioxide (NO2)": 16.05,
+      "Fine particles (PM 2.5)": 6.07
+    },
+    {
+      "date": "2022-06-01",
+      "formattedDate": "May 31, 2022",
+      "Nitrogen dioxide (NO2)": 11.92,
+      "Fine particles (PM 2.5)": 6.74,
+      "Ozone (O3)": 33.15
+    },
+    {
+      "date": "2022-12-01",
+      "formattedDate": "Nov 30, 2022",
+      "Nitrogen dioxide (NO2)": 20.95,
+      "Fine particles (PM 2.5)": 6.46
+    },
+    {
+      "date": "2023-01-01",
+      "formattedDate": "Dec 31, 2022",
+      "Nitrogen dioxide (NO2)": 16.72,
+      "Fine particles (PM 2.5)": 6.85
+    },
+    {
+      "date": "2023-06-01",
+      "formattedDate": "May 31, 2023",
+      "Nitrogen dioxide (NO2)": 13.2,
+      "Fine particles (PM 2.5)": 8.99,
+      "Ozone (O3)": 34.44
+    }
+  ],
+  "yearlyData": [
+    {
+      "year": 2005,
+      "Annual vehicle miles traveled": 67.18,
+      "Asthma emergency department visits due to PM2.5": 90.43,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 20.73,
+      "Asthma hospitalizations due to Ozone": 13.52,
+      "Outdoor Air Toxics - Formaldehyde": 3.2,
+      "Asthma emergency departments visits due to Ozone": 67.7,
+      "Annual vehicle miles traveled (cars)": 62.8,
+      "Outdoor Air Toxics - Benzene": 2.91,
+      "Annual vehicle miles traveled (trucks)": 3.77,
+      "Deaths due to PM2.5": 66.91,
+      "Cardiac and respiratory deaths due to Ozone": 5.09,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 26.15
+    },
+    {
+      "year": 2008,
+      "Nitrogen dioxide (NO2)": 28.29,
+      "Fine particles (PM 2.5)": 12.27
+    },
+    {
+      "year": 2009,
+      "Nitrogen dioxide (NO2)": 24.27,
+      "Fine particles (PM 2.5)": 10.53,
+      "Asthma emergency department visits due to PM2.5": 73.48,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 14.44,
+      "Ozone (O3)": 24.76,
+      "Asthma hospitalizations due to Ozone": 14.05,
+      "Asthma emergency departments visits due to Ozone": 76.27,
+      "Deaths due to PM2.5": 49.26,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 17.71,
+      "Cardiac and respiratory deaths due to Ozone": 4.87
+    },
+    {
+      "year": 2010,
+      "Nitrogen dioxide (NO2)": 24.94,
+      "Fine particles (PM 2.5)": 11.99,
+      "Annual vehicle miles traveled": 73.14,
+      "Ozone (O3)": 32.44,
+      "Annual vehicle miles traveled (cars)": 67.61,
+      "Annual vehicle miles traveled (trucks)": 3.42
+    },
+    {
+      "year": 2011,
+      "Fine particles (PM 2.5)": 10.3,
+      "Nitrogen dioxide (NO2)": 22.22,
+      "Ozone (O3)": 31.82,
+      "Outdoor Air Toxics - Formaldehyde": 2.16,
+      "Outdoor Air Toxics - Benzene": 1.64
+    },
+    {
+      "year": 2012,
+      "Nitrogen dioxide (NO2)": 21.81,
+      "Fine particles (PM 2.5)": 10.24,
+      "Asthma emergency department visits due to PM2.5": 67.58,
+      "Ozone (O3)": 32.92,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 12.09,
+      "Asthma hospitalizations due to Ozone": 14.31,
+      "Asthma emergency departments visits due to Ozone": 82.67,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 13.37,
+      "Deaths due to PM2.5": 41.74,
+      "Cardiac and respiratory deaths due to Ozone": 5.14
+    },
+    {
+      "year": 2013,
+      "Nitrogen dioxide (NO2)": 22.24,
+      "Fine particles (PM 2.5)": 10.78,
+      "Boiler Emissions- Total SO2 Emissions": 14.23,
+      "Ozone (O3)": 30.04,
+      "Boiler Emissions- Total PM2.5 Emissions": 1.66,
+      "Boiler Emissions- Total NOx Emissions": 56.3
+    },
+    {
+      "year": 2014,
+      "Nitrogen dioxide (NO2)": 20.75,
+      "Fine particles (PM 2.5)": 9.31,
+      "Ozone (O3)": 30.45,
+      "Outdoor Air Toxics - Formaldehyde": 1.54,
+      "Outdoor Air Toxics - Benzene": 0.92
+    },
+    {
+      "year": 2015,
+      "Nitrogen dioxide (NO2)": 19.82,
+      "Fine particles (PM 2.5)": 8.78,
+      "Boiler Emissions- Total SO2 Emissions": 7.75,
+      "Asthma emergency department visits due to PM2.5": 54.18,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 12.2,
+      "Ozone (O3)": 30.91,
+      "Asthma hospitalizations due to Ozone": 10.59,
+      "Boiler Emissions- Total NOx Emissions": 51.28,
+      "Boiler Emissions- Total PM2.5 Emissions": 1.09,
+      "Asthma emergency departments visits due to Ozone": 72.23,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 16.99,
+      "Deaths due to PM2.5": 38.56,
+      "Cardiac and respiratory deaths due to Ozone": 4.89
+    },
+    {
+      "year": 2016,
+      "Nitrogen dioxide (NO2)": 20.53,
+      "Fine particles (PM 2.5)": 8.33,
+      "Ozone (O3)": 32.98
+    },
+    {
+      "year": 2017,
+      "Nitrogen dioxide (NO2)": 19.95,
+      "Fine particles (PM 2.5)": 8.56,
+      "Asthma emergency department visits due to PM2.5": 43.58,
+      "Respiratory hospitalizations due to PM2.5 (age 20+)": 7.44,
+      "Ozone (O3)": 28.79,
+      "Asthma hospitalizations due to Ozone": 8.53,
+      "Asthma emergency departments visits due to Ozone": 60.46,
+      "Deaths due to PM2.5": 33.92,
+      "Cardiac and respiratory deaths due to Ozone": 4.85,
+      "Cardiovascular hospitalizations due to PM2.5 (age 40+)": 9.65
+    },
+    {
+      "year": 2018,
+      "Nitrogen dioxide (NO2)": 18.4,
+      "Fine particles (PM 2.5)": 7.93,
+      "Ozone (O3)": 29.92
+    },
+    {
+      "year": 2019,
+      "Nitrogen dioxide (NO2)": 19.03,
+      "Fine particles (PM 2.5)": 7.71,
+      "Annual vehicle miles traveled": 79.97,
+      "Ozone (O3)": 29.65,
+      "Annual vehicle miles traveled (cars)": 72.91,
+      "Annual vehicle miles traveled (trucks)": 4.48
+    },
+    {
+      "year": 2020,
+      "Fine particles (PM 2.5)": 6.8,
+      "Nitrogen dioxide (NO2)": 16.93,
+      "Ozone (O3)": 29.73
+    },
+    {
+      "year": 2021,
+      "Nitrogen dioxide (NO2)": 16.99,
+      "Fine particles (PM 2.5)": 7.49,
+      "Ozone (O3)": 29.74
+    },
+    {
+      "year": 2022,
+      "Nitrogen dioxide (NO2)": 16.31,
+      "Fine particles (PM 2.5)": 6.42,
+      "Ozone (O3)": 33.15
+    },
+    {
+      "year": 2023,
+      "Nitrogen dioxide (NO2)": 14.96,
+      "Fine particles (PM 2.5)": 7.92,
+      "Ozone (O3)": 34.44
+    }
+  ]
+}
